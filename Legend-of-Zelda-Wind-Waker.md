@@ -8,7 +8,7 @@ Legend of Zelda Wind Waker
 
 ### Config Info
 - Game: [Config](https://github.com/Kavex/Game-Saves-and-Configs/blob/master/Dolphin/GameConfigs/GZL.ini)
-- Controller Config: [Config](https://github.com/Kavex/Game-Saves-and-Configs/wiki/Controller-Configs)
+- Controller: [Config](https://github.com/Kavex/Game-Saves-and-Configs/wiki/Controller-Configs)
 
 ### Emulator/System
 - [ ] Steam
