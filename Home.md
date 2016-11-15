@@ -3,9 +3,9 @@
 
 ### Saved Games:
 * [Legend of Zelda Wind Waker](https://github.com/Kavex/Game-Saves-and-Configs/wiki/Legend-of-Zelda-Wind-Waker)
+* [Metroid Prime](https://github.com/Kavex/Game-Saves-and-Configs/wiki/Metroid-Prime)
 
 ### Too-Do Add:
-* `Metroid Prime [USA v1.02]`
 * `Super Mario Sunshine [USA]`
 * `Legend of Zelda: Twilight Princess [GC USA]`
 
