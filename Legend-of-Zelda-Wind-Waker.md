@@ -3,7 +3,7 @@ Legend of Zelda Wind Waker
 
 ### Memory Card/Save Info
 - Memory Card: A
-- Slot 1: Incomplete - Tower of the Gods 11/14/16
+- Slot 1: Incomplete - Restore Master Sword 11/15/16
 - Slot 2: None
 
 ### Config Info
