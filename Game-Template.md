@@ -5,8 +5,9 @@ N/A
 N/A
 
 ### Config Info
-Game: 
-Controller:
+- Game: N/A
+- Steam Controller: N/A
+- System Controller: N/A
 
 ### Emulator/System
 N/A
