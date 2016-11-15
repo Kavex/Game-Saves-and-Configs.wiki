@@ -9,8 +9,7 @@ Metroid Prime V1.02
 
 ### Config Info
 - Game: N/A
-- Steam Controller: [Config](https://github.com/Kavex/EmulatorProfiles/blob/master/Steam/DolphinGameCube.vdf)
-- System Controller: [Config](https://github.com/Kavex/EmulatorProfiles/blob/master/Dolphin/GCPad/Steam%20Controller.ini)
+- Controller Config: [Config](https://github.com/Kavex/Game-Saves-and-Configs/wiki/Controller-Configs)
 
 ### Emulator/System
 - [ ] Steam
