@@ -9,3 +9,6 @@
 * `Super Mario Sunshine [USA]`
 * `Legend of Zelda: Twilight Princess [GC USA]`
 
+
+Controller configs can be found [here](https://github.com/Kavex/Game-Saves-and-Configs/wiki/Controller-Configs)
+
