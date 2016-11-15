@@ -1,4 +1,7 @@
 ### Game
+
+![](https://github.com/Kavex/Game-Saves-and-Configs/blob/master/Game%20Grid/Gamecube/Metroid%20Prime.png)
+
 Metroid Prime V1.02
 
 ### Guide
