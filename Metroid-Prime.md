@@ -4,8 +4,6 @@ Metroid Prime V1.02
 ### Save Info
 - Slot 1: Initial Save
 - Slot 2: N/A
-- Slot 3: N/A
-- Slot 4: N/A
 
 ### Config Info
 - Game: N/A
