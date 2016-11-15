@@ -1,4 +1,5 @@
 ### Game
+![](https://github.com/Kavex/Game-Saves-and-Configs/blob/master/Game%20Grid/Gamecube/The%20Legend%20of%20Zelda%20-%20The%20Wind%20Waker.png)
 Legend of Zelda Wind Waker
 
 ### Guide
