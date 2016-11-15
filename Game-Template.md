@@ -17,10 +17,10 @@ N/A
 - [ ] Steam/PC
 - [ ] [Cemu](http://cemu.info/)
 - [ ] [Dolphin 5.0 Stable](https://dolphin-emu.org)
-- [ ] [ePSXe](http://www.epsxe.com/download.php)
-- [ ] [Nestopia](http://nestopia.sourceforge.net/)
-- [ ] [PCSX2](http://pcsx2.net/)
-- [ ] [Project64](http://www.emulator-zone.com/doc.php/n64/project64.html)
+- [ ] [ePSXe 2.0.5](http://www.epsxe.com/download.php)
+- [ ] [Nestopia 1.40](http://nestopia.sourceforge.net/)
+- [ ] [PCSX2 1.4.0 Stable](http://pcsx2.net/)
+- [ ] [Project64 2.3](http://www.pj64-emu.com/downloads/project64/binaries/)
 - [ ] [Snes9x 1.54.1](http://www.emulator-zone.com/doc.php/snes/snes9x.html)
 - [ ] [VisualBoyAdvance 1.80](http://www.emulator-zone.com/doc.php/gba/vboyadvance.html)
 
