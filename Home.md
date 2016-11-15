@@ -7,5 +7,5 @@
 ### Too-Do Add:
 * `Metroid Prime [USA v1.02]`
 * `Super Mario Sunshine [USA]`
-* `Legend of Zelda: Twilight Princess [GC USA]'
+* `Legend of Zelda: Twilight Princess [GC USA]`
 
