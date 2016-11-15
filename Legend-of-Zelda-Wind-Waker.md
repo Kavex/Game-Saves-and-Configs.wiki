@@ -1,5 +1,6 @@
 ### Game
 Legend of Zelda Wind Waker
+[Guide](http://www.zeldadungeon.net/the-wind-waker-walkthrough/)
 
 ### Memory Card/Save Info
 - Memory Card: A
