@@ -2,7 +2,7 @@
 * [Dolphin](https://dolphin-emu.org)
 
 ### Saved Games:
-* `Legend of Zelda Wind Waker (Incomplete - Tower of the Gods) [USA] (11/14/16)`
+* [Legend of Zelda Wind Waker](https://github.com/Kavex/Game-Saves-and-Configs/wiki/Legend-of-Zelda-Wind-Waker)
 
 ### Too-Do Add:
 * `Metroid Prime [USA v1.02]`
