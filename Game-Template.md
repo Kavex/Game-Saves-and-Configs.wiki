@@ -1,11 +1,10 @@
 ### Game
 N/A
 
-### Save Info
+### Memory Card/Save Info
+- Memory Card: N/A
 - Slot 1: N/A
 - Slot 2: N/A
-- Slot 3: N/A
-- Slot 4: N/A
 
 ### Config Info
 - Game: N/A
