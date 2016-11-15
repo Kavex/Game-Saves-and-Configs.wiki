@@ -29,3 +29,4 @@ Legend of Zelda Wind Waker
 
 ### Notes:
 ![](https://github.com/Kavex/Game-Saves-and-Configs/blob/master/Wiki/Wind%20Waker/the_wind_waker_full_sea_chart__very_large_scale__by_zantaff-d60hloa.jpg)
+[Full Size](https://github.com/Kavex/Game-Saves-and-Configs/raw/master/Wiki/Wind%20Waker/the_wind_waker_full_sea_chart__very_large_scale__by_zantaff-d60hloa.jpg)
