@@ -8,7 +8,7 @@ N/A
 
 ### Config Info
 - Game: N/A
-- Controller Config: [Config](https://github.com/Kavex/Game-Saves-and-Configs/wiki/Controller-Configs)
+- Controller: [Config](https://github.com/Kavex/Game-Saves-and-Configs/wiki/Controller-Configs)
 
 ### Emulator/System
 - [ ] Steam
