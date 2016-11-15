@@ -1,6 +1,6 @@
 ### Dolphin Controller Config
-* [Xinput GCPad](https://github.com/Kavex/EmulatorProfiles/blob/master/Dolphin/GCPad/Steam%20Controller.ini)
+* [GCPad (Xinput)](https://github.com/Kavex/EmulatorProfiles/blob/master/Dolphin/GCPad/Steam%20Controller.ini)
 
 ### Steam Controller Config
-* [Dolphin GC Xinput](https://github.com/Kavex/EmulatorProfiles/blob/master/Dolphin/GCPad/Steam%20Controller.ini)
+* [Dolphin GC (Xinput)](https://github.com/Kavex/EmulatorProfiles/blob/master/Dolphin/GCPad/Steam%20Controller.ini)
 * [Snes9x Default Binding](https://github.com/Kavex/EmulatorProfiles/blob/master/Steam/Snes9x.vdf)
