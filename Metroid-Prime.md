@@ -1,7 +1,8 @@
 ### Game
 Metroid Prime V1.02
 
-### Save Info
+### Memory Card/Save Info
+- Memory Card: A
 - Slot 1: Initial Save
 - Slot 2: N/A
 
