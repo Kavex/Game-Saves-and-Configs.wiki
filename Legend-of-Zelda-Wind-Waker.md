@@ -13,7 +13,8 @@ Legend of Zelda Wind Waker
 - System Controller: [Config](https://github.com/Kavex/EmulatorProfiles/blob/master/Dolphin/GCPad/Steam%20Controller.ini)
 
 ### Emulator/System
-[Dolphin 5.0 Stable](https://dolphin-emu.org)
+- [ ] Steam
+- [X] [Dolphin 5.0 Stable](https://dolphin-emu.org)
 
 ### Rom used?
 [GameCube USA](http://www.emuparadise.me/Nintendo_Gamecube_ISOs/The_Legend_Of_Zelda_The_Wind_Waker/66445)
