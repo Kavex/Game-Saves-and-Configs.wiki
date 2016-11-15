@@ -1,6 +1,9 @@
 ### Game
 N/A
 
+### Guide
+N/A
+
 ### Memory Card/Save Info
 - Memory Card: N/A
 - Slot 1: N/A
