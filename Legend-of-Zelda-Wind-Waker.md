@@ -2,8 +2,10 @@
 Legend of Zelda Wind Waker
 
 ### Save Info
-Slot 1: Incomplete - Tower of the Gods 11/14/16
-
+- Slot 1: Incomplete - Tower of the Gods 11/14/16
+- Slot 2: None
+- Slot 3: None
+- Slot 4: None
 
 ### Config Info
 - Game: [Config](https://github.com/Kavex/Game-Saves-and-Configs/blob/master/Dolphin/GameConfigs/GZL.ini)
