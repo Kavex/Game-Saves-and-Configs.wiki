@@ -26,3 +26,6 @@ Legend of Zelda Wind Waker
 
 ### Rom used?
 [GC USA](http://www.emuparadise.me/Nintendo_Gamecube_ISOs/The_Legend_Of_Zelda_The_Wind_Waker/66445)
+
+### Notes:
+![](http://img03.deviantart.net/2094/i/2013/095/d/d/the_wind_waker_full_sea_chart_w__pictures____by_zantaff-d60jhwq.jpg)
